@@ -3,80 +3,58 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CV · Mateo de la Cruz Méndez — Ingeniero de Software</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<title>CV - Mateo de la Cruz Méndez</title>
 <style>
   :root{
-    --ink:#1a2233;--muted:#5b6678;--soft:#8893a6;
-    --brand:#2563eb;--brand-2:#7c3aed;--accent:#0891b2;
-    --line:#e4e8ef;--bg:#eef1f6;--side:#0f1830;
-    --grad:linear-gradient(135deg,#2563eb,#7c3aed);
+    --ink:#222;--muted:#4a4a4a;--soft:#6b6b6b;
+    --navy:#1f3a5f;--side:#263241;--side-txt:#e6eaef;--side-head:#a9c1dc;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  h1,h2,h3,.f{font-family:'Sora',sans-serif;letter-spacing:-.01em}
+  html{font-size:14px}
+  body{font-family:Calibri,Carlito,'Segoe UI',Arial,sans-serif;color:var(--ink);background:#e9e9e9;line-height:1.4;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{color:inherit}
 
-  .toolbar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);padding:10px 0;text-align:center}
-  .toolbar .wrap{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
-  .toolbar span{color:var(--muted);font-size:.85rem}
-  .tb-btn{background:var(--grad);color:#fff;border:0;padding:9px 20px;border-radius:9px;font-weight:600;cursor:pointer;font-size:.9rem;font-family:'Sora'}
-  .tb-btn:hover{filter:brightness(1.08)}
-  .tb-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
-  .tb-ghost:hover{border-color:var(--brand);color:var(--brand)}
+  .toolbar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #ddd;padding:8px 0}
+  .toolbar .wrap{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;font-size:.85rem;color:#555}
+  .toolbar button{font:inherit;padding:5px 14px;border:1px solid #bbb;background:#f7f7f7;border-radius:3px;cursor:pointer}
+  .toolbar button:hover{background:#eee}
 
-  .page{width:210mm;min-height:297mm;margin:18px auto;background:#fff;display:grid;grid-template-columns:74mm 1fr;box-shadow:0 10px 40px -10px rgba(0,0,0,.25);overflow:hidden}
+  .page{width:210mm;min-height:297mm;margin:16px auto;background:#fff;display:grid;grid-template-columns:68mm 1fr;box-shadow:0 1px 6px rgba(0,0,0,.2)}
 
-  /* Sidebar */
-  .side{background:var(--side);color:#dfe5f0;padding:32px 24px}
-  .avatar{width:96px;height:96px;border-radius:22px;background:var(--grad);display:grid;place-items:center;font-family:'Sora';font-weight:800;font-size:2.4rem;color:#fff;margin-bottom:18px;box-shadow:0 12px 30px -10px #7c3aed}
-  .side h1{font-size:1.5rem;font-weight:800;color:#fff;line-height:1.15}
-  .side .title{color:#7fb0ff;font-weight:600;font-size:.95rem;margin-top:4px;margin-bottom:22px}
-  .side h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:#7fb0ff;margin:22px 0 12px;padding-bottom:7px;border-bottom:1px solid rgba(255,255,255,.12)}
-  .ct{display:flex;gap:9px;align-items:flex-start;font-size:.82rem;color:#cbd4e4;margin-bottom:9px;word-break:break-word}
-  .ct svg{width:15px;height:15px;stroke:#7fb0ff;fill:none;stroke-width:1.8;flex-shrink:0;margin-top:2px}
-  .skill-block{margin-bottom:14px}
-  .skill-block .lbl{font-size:.78rem;font-weight:600;color:#fff;margin-bottom:7px}
-  .sk{display:flex;flex-wrap:wrap;gap:5px}
-  .sk span{font-size:.7rem;background:rgba(127,176,255,.14);border:1px solid rgba(127,176,255,.25);color:#dfe9fb;padding:3px 8px;border-radius:6px}
-  .lang-row{display:flex;justify-content:space-between;font-size:.8rem;color:#cbd4e4;margin-bottom:7px}
-  .dots{display:flex;gap:4px;align-items:center}
-  .dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.2)}
-  .dots i.on{background:#7fb0ff}
+  .side{background:var(--side);color:var(--side-txt);padding:30px 20px}
+  .side h2{font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;color:var(--side-head);margin:20px 0 8px;padding-bottom:4px;border-bottom:1px solid rgba(255,255,255,.25)}
+  .side h2:first-child{margin-top:0}
+  .side p{font-size:.86rem;margin-bottom:5px;word-break:break-word}
+  .side .lbl{font-weight:bold;color:#fff;display:block}
 
-  /* Main */
-  .main{padding:32px 30px}
-  .sec{margin-bottom:22px}
-  .sec-title{display:flex;align-items:center;gap:10px;font-size:.92rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--brand);margin-bottom:14px}
-  .sec-title .bar{width:26px;height:3px;background:var(--grad);border-radius:3px}
-  .summary{font-size:.88rem;color:var(--muted);line-height:1.65}
-  .summary b{color:var(--ink)}
+  .main{padding:26px 26px}
+  .main h1{font-size:1.9rem;color:var(--navy);line-height:1.1}
+  .main .title{font-size:1.05rem;color:var(--muted);margin:2px 0 12px}
+  .main h2{font-size:.95rem;text-transform:uppercase;letter-spacing:.04em;color:var(--navy);border-bottom:1.5px solid var(--navy);padding-bottom:3px;margin:14px 0 8px;break-after:avoid}
+  .summary{font-size:.92rem;color:var(--muted)}
 
-  .job{margin-bottom:16px;position:relative;padding-left:18px}
-  .job::before{content:"";position:absolute;left:0;top:5px;width:9px;height:9px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px rgba(37,99,235,.15)}
-  .job::after{content:"";position:absolute;left:4px;top:16px;bottom:-8px;width:1.5px;background:var(--line)}
-  .job:last-child::after{display:none}
-  .job .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
-  .job .role{font-family:'Sora';font-weight:700;font-size:.98rem}
-  .job .date{font-size:.74rem;color:var(--soft);font-weight:500;white-space:nowrap}
-  .job .co{color:var(--brand);font-weight:600;font-size:.85rem;margin:1px 0 6px}
-  .job p{font-size:.82rem;color:var(--muted);line-height:1.55}
-  .job .tech{font-size:.74rem;color:var(--soft);margin-top:5px}
-  .job .tech b{color:var(--ink);font-weight:600}
+  .job,.edu{break-inside:avoid}
+  .side,.main{-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .job{margin-bottom:12px}
+  .job .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .job .role{font-weight:bold;font-size:1rem}
+  .job .date{font-size:.82rem;color:var(--soft);white-space:nowrap}
+  .job .co{color:var(--navy);font-size:.9rem;margin-bottom:3px}
+  .job p{font-size:.88rem;color:var(--muted)}
+  .job .tech{font-size:.82rem;color:var(--soft);margin-top:3px}
+  .job .tech b{color:var(--ink)}
 
-  .edu{margin-bottom:13px}
-  .edu .d{font-family:'Sora';font-weight:700;font-size:.9rem}
-  .edu .i{font-size:.81rem;color:var(--muted)}
-  .edu .y{font-size:.74rem;color:var(--soft);font-weight:500}
-  .certs{display:flex;flex-wrap:wrap;gap:8px}
-  .cert{font-size:.78rem;background:#f3f5fa;border:1px solid var(--line);border-radius:8px;padding:6px 11px;color:var(--ink)}
-  .cert b{color:var(--brand)}
+  .edu{margin-bottom:9px}
+  .edu .d{font-weight:bold;font-size:.95rem}
+  .edu .i,.edu .y{font-size:.86rem;color:var(--muted)}
+  .certs{padding-left:18px;font-size:.88rem;color:var(--muted)}
+  .certs li{margin-bottom:3px}
+  .certs b{color:var(--ink)}
 
   @media print{
     .toolbar{display:none}
     body{background:#fff}
-    .page{margin:0;box-shadow:none;width:100%;min-height:auto}
+    .page{margin:0;box-shadow:none;width:100%;min-height:296mm}
     @page{size:A4;margin:0}
   }
   @media(max-width:780px){
@@ -87,193 +65,161 @@
 <body>
 <div class="toolbar">
   <div class="wrap">
-    <span data-i18n="tb_hint">Para guardar como PDF: presiona el botón o usa Ctrl/Cmd + P → «Guardar como PDF»</span>
-    <button class="tb-btn tb-ghost" id="langBtn">EN</button>
-    <button class="tb-btn" onclick="window.print()" data-i18n="tb_download">🖨️ Descargar PDF</button>
+    <span data-i18n="tb_hint">Para guardar como PDF usa el botón o Ctrl + P → Guardar como PDF</span>
+    <button id="langBtn">EN</button>
+    <button onclick="window.print()" data-i18n="tb_download">Imprimir / PDF</button>
   </div>
 </div>
 
 <div class="page">
   <aside class="side">
-    <div class="avatar">MC</div>
-    <h1>Mateo de la Cruz Méndez</h1>
-    <div class="title" data-i18n="title">Ingeniero de Software · Full Stack .NET</div>
-
     <h2 data-i18n="h_contact">Contacto</h2>
-    <div class="ct"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg> iscmateomendez@gmail.com</div>
-    <div class="ct"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg> 993 383 0193</div>
-    <div class="ct"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> <span data-i18n="loc">Nacajuca, Villahermosa, Tabasco · México</span></div>
+    <p>iscmateomendez@gmail.com</p>
+    <p>993 383 0193</p>
+    <p data-i18n="loc">Nacajuca, Tabasco, México</p>
 
-    <h2 data-i18n="h_stack">Stack técnico</h2>
-    <div class="skill-block">
-      <div class="lbl" data-i18n="sk_backend">Backend</div>
-      <div class="sk"><span>C# .NET</span><span>.NET Core</span><span>VB.NET</span><span>Java</span><span>Spring Boot</span><span>ASP.NET MVC</span><span>Entity Framework</span><span>LINQ</span><span>Web Services</span><span>API REST</span><span>NestJS</span><span>Node.js</span></div>
-    </div>
-    <div class="skill-block">
-      <div class="lbl" data-i18n="sk_frontend">Frontend</div>
-      <div class="sk"><span>Vue.js</span><span>Angular</span><span>React</span><span>PrimeVue / PrimeNG</span><span>TypeScript</span><span>JavaScript ES6</span><span>jQuery</span><span>Bootstrap</span></div>
-    </div>
-    <div class="skill-block">
-      <div class="lbl" data-i18n="sk_db">Bases de datos</div>
-      <div class="sk"><span>SQL Server</span><span data-i18n="t_sp">Stored Procedures</span><span>Oracle</span><span>MySQL</span><span>MariaDB</span></div>
-    </div>
-    <div class="skill-block">
-      <div class="lbl" data-i18n="sk_tools">Herramientas & métodos</div>
-      <div class="sk"><span>Git</span><span>Visual Studio</span><span>VS Code</span><span>Swagger</span><span>Scrum</span><span>SDD (Spec Driven Development)</span><span>Linux</span><span data-i18n="t_ai">IA (apoyo)</span><span>Claude</span><span>GitHub Copilot</span><span>Cursor</span><span>Codex</span><span>Gemini</span></div>
-    </div>
-    <div class="skill-block">
-      <div class="lbl" data-i18n="sk_net">Redes & Infraestructura</div>
-      <div class="sk"><span data-i18n="t_dns">Servidor DNS (Unbound)</span><span>MikroTik / RouterOS</span><span data-i18n="t_ookla">Servidor Ookla Speedtest</span></div>
-    </div>
+    <h2 data-i18n="h_stack">Conocimientos técnicos</h2>
+    <p><span class="lbl">Backend</span>C# .NET, .NET Core, VB.NET, ASP.NET MVC, Entity Framework, LINQ, Web Services, API REST, PHP (Laravel), Java (Spring Boot), Node.js (NestJS)</p>
+    <p><span class="lbl">Frontend</span>Vue.js, Angular, React, PrimeVue, PrimeNG, TypeScript, JavaScript, jQuery, Bootstrap</p>
+    <p><span class="lbl" data-i18n="sk_db">Bases de datos</span><span data-i18n="db_list">SQL Server (procedimientos almacenados), Oracle, MySQL, MariaDB, PostgreSQL</span></p>
+    <p><span class="lbl" data-i18n="sk_tools">Herramientas</span>Git, Visual Studio, VS Code, Swagger, Linux, Scrum, SDD (Spec Driven Development), GitHub Copilot, Claude</p>
+    <p><span class="lbl" data-i18n="sk_net">Redes</span><span data-i18n="net_list">MikroTik (RouterOS), servidor DNS Unbound, servidor Ookla Speedtest</span></p>
 
     <h2 data-i18n="h_langs">Idiomas</h2>
-    <div class="lang-row"><span data-i18n="l_es">Español</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
-    <div class="lang-row"><span data-i18n="l_en">Inglés</span><span class="dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div>
+    <p data-i18n="l_es">Español: nativo</p>
+    <p data-i18n="l_en">Inglés: básico-intermedio</p>
   </aside>
 
   <main class="main">
-    <section class="sec">
-      <div class="sec-title"><span class="bar"></span> <span data-i18n="h_profile">Perfil profesional</span></div>
-      <p class="summary" data-i18n="summary">Ingeniero de Software con <b>más de 12 años de experiencia</b> desarrollando aplicaciones empresariales de extremo a extremo. Especialista en <b>C# .NET, .NET Core, VB.NET y SQL Server</b> en el backend, y <b>Vue.js, Angular y React</b> (con componentes <b>PrimeVue / PrimeNG</b>) en el frontend. Actualmente con <b>5 años en DaCodes</b> asignado a <b>Azzule</b>, desarrollando una suite internacional de certificación de alimentos bajo metodología <b>Scrum</b>. Integro la <b>IA como herramienta de productividad</b>, conservando plena autonomía técnica para trabajar sin ella.</p>
-    </section>
+    <h1>Mateo de la Cruz Méndez</h1>
+    <div class="title" data-i18n="title">Ingeniero de Software · Full Stack .NET</div>
 
-    <section class="sec">
-      <div class="sec-title"><span class="bar"></span> <span data-i18n="h_exp">Experiencia profesional</span></div>
-      <div id="jobs"><!-- Generado desde CONFIG.jobs --></div>
-    </section>
+    <h2 data-i18n="h_profile">Perfil</h2>
+    <p class="summary" data-i18n="summary"></p>
 
-    <section class="sec">
-      <div class="sec-title"><span class="bar"></span> <span data-i18n="h_edu">Formación académica</span></div>
-      <div class="edu">
-        <div class="d" data-i18n="edu_msc_t">Maestría en Tecnologías de Información y Comunicación</div>
-        <div class="i" data-i18n="edu_msc_i">Especialidad en Desarrollo de Software — Instituto Tecnológico de Villahermosa</div>
-        <div class="y">2015 — 2017</div>
-      </div>
-      <div class="edu">
-        <div class="d" data-i18n="edu_bsc_t">Ingeniería en Sistemas Computacionales</div>
-        <div class="i" data-i18n="edu_bsc_i">Instituto Tecnológico de Villahermosa</div>
-        <div class="y">2009 — 2013</div>
-      </div>
-    </section>
+    <h2 data-i18n="h_exp">Experiencia laboral</h2>
+    <div id="jobs"></div>
 
-    <section class="sec">
-      <div class="sec-title"><span class="bar"></span> <span data-i18n="h_certs">Certificaciones & formación continua</span></div>
-      <div class="certs">
-        <span class="cert"><b>Scrum Master Certified</b> · VMEdu Inc. (2016)</span>
-        <span class="cert"><b>Scrum Fundamentals Certified (SFC)</b> · VMEdu Inc. (2016)</span>
-        <span class="cert"><b>Claude & NestJS</b> · Fernando Herrera <span data-i18n="in_progress">(en curso)</span></span>
-        <span class="cert">Angular Pro · Udemy</span>
-        <span class="cert" data-i18n="cert_db">Diseño de Bases de Datos Relacionales · Udemy</span>
-      </div>
-    </section>
+    <h2 data-i18n="h_edu">Formación académica</h2>
+    <div class="edu">
+      <div class="d" data-i18n="edu_msc_t">Maestría en Tecnologías de Información y Comunicación</div>
+      <div class="i" data-i18n="edu_msc_i">Especialidad en Desarrollo de Software, Instituto Tecnológico de Villahermosa</div>
+      <div class="y">2015 - 2017</div>
+    </div>
+    <div class="edu">
+      <div class="d" data-i18n="edu_bsc_t">Ingeniería en Sistemas Computacionales</div>
+      <div class="i" data-i18n="edu_bsc_i">Instituto Tecnológico de Villahermosa</div>
+      <div class="y">2009 - 2013</div>
+    </div>
 
-    <section class="sec">
-      <div class="sec-title"><span class="bar"></span> <span data-i18n="h_projects">Proyectos personales</span></div>
-      <div class="edu">
-        <div class="d">FTTH Planner · <a href="https://ftth.jemartinez.dev" style="color:inherit">ftth.jemartinez.dev</a></div>
-        <div class="i" data-i18n="cv_ftth_p">Creador, desarrollado desde cero. SaaS para diseñar redes de fibra FTTH/GPON sobre mapa y calcular su presupuesto óptico; <b>TypeScript, NestJS, React, PostGIS</b>, PWA offline y arquitectura hexagonal.</div>
-        <div class="y" data-i18n="cv_live">(en producción)</div>
-      </div>
-      <div class="edu">
-        <div class="d" data-i18n="cv_inv_t">Invitaciones Digitales</div>
-        <div class="i" data-i18n="cv_inv_p">Colaboración. Plataforma de invitaciones digitales con plantillas, vista previa en vivo, pago y publicación; <b>Astro, SolidJS, Hono, PostgreSQL</b>.</div>
-        <div class="y"><a href="https://lapary.party/" style="color:inherit">lapary.party</a></div>
-      </div>
-      <div class="edu">
-        <div class="d" data-i18n="cv_proj5_t">SIGEFOR — Gestión de Fornituras</div>
-        <div class="i" data-i18n="cv_proj5_p">Colaboración. Gestión de fornituras con trazabilidad por QR; <b>Angular + Ionic</b>, backend <b>.NET</b> y <b>SQL Server</b>, construido con IA usando <b>Claude Code</b>.</div>
-        <div class="y" data-i18n="in_progress">(en curso)</div>
-        <div class="y"><a href="https://sigefor.numobiz.com/" style="color:inherit">sigefor.numobiz.com</a></div>
-      </div>
-      <div class="edu">
-        <div class="d" data-i18n="cv_priv_t">Sistemas propios · demo privada</div>
-        <div class="i" data-i18n="cv_priv_p"><b>WispRoute</b> (administración de ISP/WISP), <b>ValiPago</b> (validación de pagos por transferencia) y un sistema de <b>préstamos y ventas a plazos</b>; NestJS, Angular/React, PostgreSQL.</div>
-      </div>
-    </section>
+    <h2 data-i18n="h_certs">Certificaciones y cursos</h2>
+    <ul class="certs">
+      <li><b>Scrum Master Certified</b>, VMEdu Inc. (2016)</li>
+      <li><b>Scrum Fundamentals Certified (SFC)</b>, VMEdu Inc. (2016)</li>
+      <li>Claude y NestJS, Fernando Herrera <span data-i18n="in_progress">(en curso)</span></li>
+      <li>Angular Pro, Udemy</li>
+      <li data-i18n="cert_db">Diseño de Bases de Datos Relacionales, Udemy</li>
+    </ul>
+
+    <h2 data-i18n="h_projects">Proyectos</h2>
+    <div class="edu">
+      <div class="d">FTTH Planner · <a href="https://ftth.jemartinez.dev">ftth.jemartinez.dev</a></div>
+      <div class="i" data-i18n="cv_ftth_p">Proyecto propio, en producción. Aplicación SaaS para diseñar redes de fibra FTTH/GPON sobre un mapa y calcular su presupuesto óptico. TypeScript, NestJS, React y PostGIS, funciona offline como PWA y usa arquitectura hexagonal.</div>
+    </div>
+    <div class="edu">
+      <div class="d"><span data-i18n="cv_inv_t">Invitaciones Digitales</span> · <a href="https://lapary.party/">lapary.party</a></div>
+      <div class="i" data-i18n="cv_inv_p">En colaboración. Plataforma de invitaciones digitales con plantillas, vista previa, pago y publicación. Astro, SolidJS, Hono y PostgreSQL.</div>
+    </div>
+    <div class="edu">
+      <div class="d"><span data-i18n="cv_proj5_t">SIGEFOR, gestión de fornituras</span> · <a href="https://sigefor.numobiz.com/">sigefor.numobiz.com</a></div>
+      <div class="i" data-i18n="cv_proj5_p">En colaboración, en desarrollo. Control de fornituras con trazabilidad por código QR. Angular e Ionic en el frontend, .NET y SQL Server en el backend, desarrollado con apoyo de Claude Code.</div>
+    </div>
+    <div class="edu">
+      <div class="d" data-i18n="cv_priv_t">Sistemas propios (demo privada)</div>
+      <div class="i" data-i18n="cv_priv_p">WispRoute para administrar proveedores de internet (ISP/WISP), ValiPago para validar pagos por transferencia y un sistema de préstamos y ventas a plazos. NestJS, Angular, React y PostgreSQL.</div>
+    </div>
   </main>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/i18next@23.11.5/dist/umd/i18next.min.js"></script>
 <script>
-/* =========================================================================
-   ⚙️  CONFIGURACIÓN EDITABLE — Modifica solo esta sección
-   ========================================================================= */
+// Edit jobs and dates here; years of experience are calculated from these dates.
 const CONFIG = {
-  hireDate: '2021-05-17',      // 📅 Contratación en DaCodes / Azzule (ajusta el año al confirmar)
-  careerStart: '2013-01-21',   // 📅 Inicio de carrera profesional
+  careerStart: '2013-01-21',
   jobs: [
     {
       current:true, since:'2021-05-17',
       roleES:'Ingeniero de Software', roleEN:'Software Engineer',
-      companyES:'DaCodes · Asignado a Azzule', companyEN:'DaCodes · Assigned to Azzule',
-      descES:'Desarrollo, configuración y soporte de la suite de sistemas de certificación de alimentos y auditorías: IntegralSystem, IntegralSystem_Utilities, OnlineAuditPortal, AuditClientPortal, WsNotifications y ExcelTool. Diseño e implementación de plantillas de certificación de alimentos y productos.',
-      descEN:'Development, configuration and support of the food-certification and audit systems suite: IntegralSystem, IntegralSystem_Utilities, OnlineAuditPortal, AuditClientPortal, WsNotifications and ExcelTool. Design and implementation of food and product certification templates.',
-      techES:'C# .NET · .NET Core · VB.NET · ASP.NET MVC · SQL Server · Vue.js · JavaScript · Web Services',
-      techEN:'C# .NET · .NET Core · VB.NET · ASP.NET MVC · SQL Server · Vue.js · JavaScript · Web Services'
+      companyES:'DaCodes, asignado a Azzule', companyEN:'DaCodes, assigned to Azzule',
+      descES:'Desarrollo, configuración y soporte de los sistemas IntegralSystem, IntegralSystem_Utilities, OnlineAuditPortal, AuditClientPortal, WsNotifications y ExcelTool, usados para auditorías y certificación de alimentos. Desarrollo y mejora de las plantillas de certificación de alimentos y productos.',
+      descEN:'Development, configuration and support of IntegralSystem, IntegralSystem_Utilities, OnlineAuditPortal, AuditClientPortal, WsNotifications and ExcelTool, the systems used for food audits and certification. Development and improvement of food and product certification templates.',
+      tech:'C# .NET, .NET Core, VB.NET, ASP.NET MVC, SQL Server, Vue.js, JavaScript, jQuery, Web Services'
     },
     {
-      dateES:'Mar 2020 — Dic 2020', dateEN:'Mar 2020 — Dec 2020',
-      roleES:'Full Stack Developer', roleEN:'Full Stack Developer',
+      dateES:'Mar 2020 - Dic 2020', dateEN:'Mar 2020 - Dec 2020',
+      roleES:'Desarrollador Full Stack', roleEN:'Full Stack Developer',
       companyES:'Azzait', companyEN:'Azzait',
-      descES:'Gestor documental con integración a Google, sistema colaborativo con módulo de administración y tablero ejecutivo para detección de oportunidades.',
-      descEN:'Document manager with Google integration, a collaborative system with an admin module, and an executive dashboard for opportunity detection.',
-      techES:'Angular · API REST .NET · Python (Dash)', techEN:'Angular · API REST .NET · Python (Dash)'
+      descES:'Gestor de documentos con integración a Google, sistema colaborativo (diseño del módulo de administración) y tablero ejecutivo para detección de oportunidades.',
+      descEN:'Document manager with Google integration, a collaborative system (I designed the admin module) and an executive dashboard for spotting opportunities.',
+      tech:'Angular, API REST .NET, Python (Dash)'
     },
     {
-      dateES:'Jul 2016 — Mar 2020', dateEN:'Jul 2016 — Mar 2020',
-      roleES:'Full Stack Developer', roleEN:'Full Stack Developer',
-      companyES:'Spacyoc · Dycren · Ionobis', companyEN:'Spacyoc · Dycren · Ionobis',
-      descES:'Sistema de operaciones financieras (SOFI): créditos, dispersión, cobranza, inversión y contabilidad. ADDIN administrador de inversiones, y plataformas web de ventas y registro de personal de salud.',
-      descEN:'Financial operations system (SOFI): loans, disbursement, collections, investment and accounting. The ADDIN investment manager, plus web platforms for sales and healthcare-staff registration.',
-      techES:'PHP · Laravel · MariaDB · JavaScript · jQuery · Linux', techEN:'PHP · Laravel · MariaDB · JavaScript · jQuery · Linux'
-    },
-    {
-      dateES:'2013 — 2016', dateEN:'2013 — 2016',
+      dateES:'Jul 2016 - Mar 2020', dateEN:'Jul 2016 - Mar 2020',
       roleES:'Desarrollador de Software', roleEN:'Software Developer',
-      companyES:'Integra IT · Secretaría de Salud Pública · ABUCU', companyEN:'Integra IT · Ministry of Health · ABUCU',
-      descES:'Proyectos para el sector petrolero (PEMEX): cumplimiento regulatorio y plataforma colaborativa. Sistemas de gestión de recursos, verificación y validación, lecciones aprendidas, control de personal y autenticación biométrica por huella digital.',
-      descEN:'Projects for the oil & gas sector (PEMEX): regulatory compliance and a collaborative platform. Resource-management, verification & validation, lessons-learned, staff-control and fingerprint biometric-authentication systems.',
-      techES:'ASP.NET · Telerik · Entity Framework · Oracle · PHP · HighCharts', techEN:'ASP.NET · Telerik · Entity Framework · Oracle · PHP · HighCharts'
+      companyES:'Spacyoc, Dycren, Ionobis', companyEN:'Spacyoc, Dycren, Ionobis',
+      descES:'Sistema de operaciones financieras (SOFI) para créditos, dispersión, cobranza, inversión y contabilidad. Sistema ADDIN para administración de inversionistas e inversiones, venta de boletos para agencia de viajes, y sistemas web de venta de créditos y registro de trabajadores de la salud.',
+      descEN:'Financial operations system (SOFI) for loans, disbursement, collections, investment and accounting. ADDIN system for managing investors and investments, ticket sales for a travel agency, and web systems for credit sales and healthcare-worker registration.',
+      tech:'PHP, Laravel, MariaDB, JavaScript, jQuery, Linux'
+    },
+    {
+      dateES:'2013 - 2016', dateEN:'2013 - 2016',
+      roleES:'Desarrollador de Software', roleEN:'Software Developer',
+      companyES:'Integra IT, Secretaría de Salud, ABUCU', companyEN:'Integra IT, Tabasco Health Department, ABUCU',
+      descES:'Aplicaciones ASP.NET para el sector petrolero (PEMEX): cumplimiento regulatorio y plataforma colaborativa. Sistemas de control de personal, metas de programas preventivos, verificación y validación, lecciones aprendidas y autenticación por huella digital.',
+      descEN:'ASP.NET applications for the oil sector (PEMEX): regulatory compliance and a collaborative platform. Systems for staff control, preventive-program goals, verification and validation, lessons learned, and fingerprint authentication.',
+      tech:'ASP.NET, Telerik, Entity Framework, Oracle, PHP, Highcharts'
     }
   ]
 };
 
 const resources = {
   es:{ translation:{
-    tb_hint:'Para guardar como PDF: presiona el botón o usa Ctrl/Cmd + P → «Guardar como PDF»', tb_download:'🖨️ Descargar PDF',
-    title:'Ingeniero de Software · Full Stack .NET', h_contact:'Contacto', loc:'Nacajuca, Villahermosa, Tabasco · México',
-    h_stack:'Stack técnico', sk_backend:'Backend', sk_frontend:'Frontend', sk_db:'Bases de datos', sk_tools:'Herramientas & métodos', sk_net:'Redes & Infraestructura',
-    t_sp:'Stored Procedures', t_ai:'IA (apoyo)', t_dns:'Servidor DNS (Unbound)', t_ookla:'Servidor Ookla Speedtest',
-    h_langs:'Idiomas', l_es:'Español', l_en:'Inglés',
-    h_profile:'Perfil profesional',
-    summary:'Ingeniero de Software con <b>más de {{total}} años de experiencia</b> desarrollando aplicaciones empresariales de extremo a extremo. Especialista en <b>C# .NET, .NET Core, VB.NET y SQL Server</b> en el backend, y <b>Vue.js, Angular y React</b> (con componentes <b>PrimeVue / PrimeNG</b>) en el frontend. Actualmente con <b>{{tenure}} años en DaCodes</b> asignado a <b>Azzule</b>, desarrollando una suite internacional de certificación de alimentos bajo metodología <b>Scrum</b>. Integro la <b>IA como herramienta de productividad</b>, conservando plena autonomía técnica para trabajar sin ella.',
-    h_exp:'Experiencia profesional', present:'Actualidad', year_one:'año', year_other:'años', tech_label:'Tecnologías',
-    h_edu:'Formación académica', edu_msc_t:'Maestría en Tecnologías de Información y Comunicación', edu_msc_i:'Especialidad en Desarrollo de Software — Instituto Tecnológico de Villahermosa',
+    tb_hint:'Para guardar como PDF usa el botón o Ctrl + P → Guardar como PDF', tb_download:'Imprimir / PDF',
+    title:'Ingeniero de Software · Full Stack .NET', h_contact:'Contacto', loc:'Nacajuca, Tabasco, México',
+    h_stack:'Conocimientos técnicos', sk_db:'Bases de datos', sk_tools:'Herramientas', sk_net:'Redes',
+    db_list:'SQL Server (procedimientos almacenados), Oracle, MySQL, MariaDB, PostgreSQL',
+    net_list:'MikroTik (RouterOS), servidor DNS Unbound, servidor Ookla Speedtest',
+    h_langs:'Idiomas', l_es:'Español: nativo', l_en:'Inglés: básico-intermedio',
+    h_profile:'Perfil',
+    summary:'Ingeniero en Sistemas Computacionales con maestría en TIC y {{total}} años desarrollando sistemas web para empresas. Mi fuerte es el backend con C# .NET, .NET Core, VB.NET y SQL Server; en el frontend trabajo con Vue.js y Angular usando PrimeVue y PrimeNG. Desde 2021 estoy en DaCodes asignado a Azzule, donde desarrollo y doy soporte a los sistemas de auditoría y certificación de alimentos dentro de un equipo Scrum.',
+    h_exp:'Experiencia laboral', present:'Actual', year_one:'año', year_other:'años', tech_label:'Tecnologías',
+    h_edu:'Formación académica', edu_msc_t:'Maestría en Tecnologías de Información y Comunicación', edu_msc_i:'Especialidad en Desarrollo de Software, Instituto Tecnológico de Villahermosa',
     edu_bsc_t:'Ingeniería en Sistemas Computacionales', edu_bsc_i:'Instituto Tecnológico de Villahermosa',
-    h_certs:'Certificaciones & formación continua', in_progress:'(en curso)', cert_db:'Diseño de Bases de Datos Relacionales · Udemy',
-    h_projects:'Proyectos', cv_live:'(en producción)',
-    cv_ftth_p:'Creador, desarrollado desde cero. SaaS para diseñar redes de fibra FTTH/GPON sobre mapa y calcular su presupuesto óptico; <b>TypeScript, NestJS, React, PostGIS</b>, PWA offline y arquitectura hexagonal.',
-    cv_inv_t:'Invitaciones Digitales', cv_inv_p:'Colaboración. Plataforma de invitaciones digitales con plantillas, vista previa en vivo, pago y publicación; <b>Astro, SolidJS, Hono, PostgreSQL</b>.',
-    cv_proj5_t:'SIGEFOR — Gestión de Fornituras', cv_proj5_p:'Colaboración. Gestión de fornituras con trazabilidad por QR; <b>Angular + Ionic</b>, backend <b>.NET</b> y <b>SQL Server</b>, construido con IA usando <b>Claude Code</b>.',
-    cv_priv_t:'Sistemas propios · demo privada', cv_priv_p:'<b>WispRoute</b> (administración de ISP/WISP), <b>ValiPago</b> (validación de pagos por transferencia) y un sistema de <b>préstamos y ventas a plazos</b>; NestJS, Angular/React, PostgreSQL.'
+    h_certs:'Certificaciones y cursos', in_progress:'(en curso)', cert_db:'Diseño de Bases de Datos Relacionales, Udemy',
+    h_projects:'Proyectos',
+    cv_ftth_p:'Proyecto propio, en producción. Aplicación SaaS para diseñar redes de fibra FTTH/GPON sobre un mapa y calcular su presupuesto óptico. TypeScript, NestJS, React y PostGIS, funciona offline como PWA y usa arquitectura hexagonal.',
+    cv_inv_t:'Invitaciones Digitales', cv_inv_p:'En colaboración. Plataforma de invitaciones digitales con plantillas, vista previa, pago y publicación. Astro, SolidJS, Hono y PostgreSQL.',
+    cv_proj5_t:'SIGEFOR, gestión de fornituras', cv_proj5_p:'En colaboración, en desarrollo. Control de fornituras con trazabilidad por código QR. Angular e Ionic en el frontend, .NET y SQL Server en el backend, desarrollado con apoyo de Claude Code.',
+    cv_priv_t:'Sistemas propios (demo privada)', cv_priv_p:'WispRoute para administrar proveedores de internet (ISP/WISP), ValiPago para validar pagos por transferencia y un sistema de préstamos y ventas a plazos. NestJS, Angular, React y PostgreSQL.'
   }},
   en:{ translation:{
-    tb_hint:'To save as PDF: click the button or use Ctrl/Cmd + P → “Save as PDF”', tb_download:'🖨️ Download PDF',
-    title:'Software Engineer · Full Stack .NET', h_contact:'Contact', loc:'Nacajuca, Villahermosa, Tabasco · Mexico',
-    h_stack:'Tech stack', sk_backend:'Backend', sk_frontend:'Frontend', sk_db:'Databases', sk_tools:'Tools & methods', sk_net:'Networks & Infrastructure',
-    t_sp:'Stored Procedures', t_ai:'AI (support)', t_dns:'DNS server (Unbound)', t_ookla:'Ookla Speedtest server',
-    h_langs:'Languages', l_es:'Spanish', l_en:'English',
-    h_profile:'Professional profile',
-    summary:'Software Engineer with <b>over {{total}} years of experience</b> building end-to-end enterprise applications. Specialist in <b>C# .NET, .NET Core, VB.NET and SQL Server</b> on the backend, and <b>Vue.js, Angular and React</b> (with <b>PrimeVue / PrimeNG</b> components) on the frontend. Currently with <b>{{tenure}} years at DaCodes</b> assigned to <b>Azzule</b>, developing an international food-certification suite under the <b>Scrum</b> methodology. I leverage <b>AI as a productivity tool</b>, keeping full technical autonomy to work without it.',
-    h_exp:'Professional experience', present:'Present', year_one:'year', year_other:'years', tech_label:'Technologies',
-    h_edu:'Education', edu_msc_t:'MSc in Information and Communication Technologies', edu_msc_i:'Software Development specialty — Instituto Tecnológico de Villahermosa',
+    tb_hint:'To save as PDF use the button or Ctrl + P → Save as PDF', tb_download:'Print / PDF',
+    title:'Software Engineer · Full Stack .NET', h_contact:'Contact', loc:'Nacajuca, Tabasco, Mexico',
+    h_stack:'Technical skills', sk_db:'Databases', sk_tools:'Tools', sk_net:'Networking',
+    db_list:'SQL Server (stored procedures), Oracle, MySQL, MariaDB, PostgreSQL',
+    net_list:'MikroTik (RouterOS), Unbound DNS server, Ookla Speedtest server',
+    h_langs:'Languages', l_es:'Spanish: native', l_en:'English: basic-intermediate',
+    h_profile:'Profile',
+    summary:'Computer Systems Engineer with an MSc in ICT and {{total}} years building web systems for businesses. My strength is backend work with C# .NET, .NET Core, VB.NET and SQL Server; on the frontend I work with Vue.js and Angular using PrimeVue and PrimeNG. Since 2021 I have been at DaCodes, assigned to Azzule, where I develop and support the food audit and certification systems as part of a Scrum team.',
+    h_exp:'Work experience', present:'Present', year_one:'year', year_other:'years', tech_label:'Technologies',
+    h_edu:'Education', edu_msc_t:'MSc in Information and Communication Technologies', edu_msc_i:'Software Development specialty, Instituto Tecnológico de Villahermosa',
     edu_bsc_t:'BSc in Computer Systems Engineering', edu_bsc_i:'Instituto Tecnológico de Villahermosa',
-    h_certs:'Certifications & continuous learning', in_progress:'(in progress)', cert_db:'Relational Database Design · Udemy',
-    h_projects:'Projects', cv_live:'(live)',
-    cv_ftth_p:'Creator, built from scratch. SaaS to design FTTH/GPON fiber networks on a map and compute their optical link budget; <b>TypeScript, NestJS, React, PostGIS</b>, offline PWA and hexagonal architecture.',
-    cv_inv_t:'Digital Invitations', cv_inv_p:'Collaboration. Digital-invitation platform with templates, live preview, payment and publishing; <b>Astro, SolidJS, Hono, PostgreSQL</b>.',
-    cv_proj5_t:'SIGEFOR — Supplies Management', cv_proj5_p:'Collaboration. Supplies management with QR traceability; <b>Angular + Ionic</b>, a <b>.NET</b> backend and <b>SQL Server</b>, built with AI using <b>Claude Code</b>.',
-    cv_priv_t:'Own systems · private demo', cv_priv_p:'<b>WispRoute</b> (ISP/WISP management), <b>ValiPago</b> (bank-transfer payment validation) and a <b>loans & installment sales</b> system; NestJS, Angular/React, PostgreSQL.'
+    h_certs:'Certifications and courses', in_progress:'(in progress)', cert_db:'Relational Database Design, Udemy',
+    h_projects:'Projects',
+    cv_ftth_p:'My own project, live. SaaS app to design FTTH/GPON fiber networks on a map and calculate their optical budget. TypeScript, NestJS, React and PostGIS; works offline as a PWA and uses hexagonal architecture.',
+    cv_inv_t:'Digital Invitations', cv_inv_p:'Collaboration. Digital invitation platform with templates, preview, payment and publishing. Astro, SolidJS, Hono and PostgreSQL.',
+    cv_proj5_t:'SIGEFOR, equipment management', cv_proj5_p:'Collaboration, in progress. Equipment control with QR-code traceability. Angular and Ionic on the frontend, .NET and SQL Server on the backend, built with help from Claude Code.',
+    cv_priv_t:'Own systems (private demo)', cv_priv_p:'WispRoute for managing internet providers (ISP/WISP), ValiPago for validating bank-transfer payments, and a loans and installment-sales system. NestJS, Angular, React and PostgreSQL.'
   }}
 };
 
@@ -286,42 +232,40 @@ function yearsSince(iso){
   if(m<0 || (m===0 && n.getDate()<s.getDate())) y--;
   return Math.max(0,y);
 }
-const tenureYears=yearsSince(CONFIG.hireDate), totalYears=yearsSince(CONFIG.careerStart);
 
 function renderJobs(lang){
-  const box=document.getElementById('jobs');
-  const ylabel=(y)=> y===1 ? i18next.t('year_one') : i18next.t('year_other');
-  box.innerHTML = CONFIG.jobs.map(j=>{
-    const role=lang==='es'?j.roleES:j.roleEN;
-    let company=lang==='es'?j.companyES:j.companyEN;
-    let date;
+  const t=(k)=> typeof i18next==='undefined' ? resources[lang].translation[k] : i18next.t(k);
+  document.getElementById('jobs').innerHTML = CONFIG.jobs.map(j=>{
+    const es=lang==='es';
+    let company=es?j.companyES:j.companyEN, date;
     if(j.current){
-      const d=new Date(j.since);
-      date=`${MONTHS[lang][d.getMonth()]} ${d.getFullYear()} — ${i18next.t('present')}`;
-      const y=yearsSince(j.since);
-      company += ` · ${y} ${ylabel(y)}`;
-    } else { date=lang==='es'?j.dateES:j.dateEN; }
-    const desc=lang==='es'?j.descES:j.descEN;
-    const tech=lang==='es'?j.techES:j.techEN;
+      const d=new Date(j.since), y=yearsSince(j.since);
+      date=`${MONTHS[lang][d.getMonth()]} ${d.getFullYear()} - ${t('present')}`;
+      company += ` (${y} ${y===1?t('year_one'):t('year_other')})`;
+    } else { date=es?j.dateES:j.dateEN; }
     return `<div class="job">
-        <div class="top"><span class="role">${role}</span><span class="date">${date}</span></div>
+        <div class="top"><span class="role">${es?j.roleES:j.roleEN}</span><span class="date">${date}</span></div>
         <div class="co">${company}</div>
-        <p>${desc}</p>
-        <div class="tech"><b>${i18next.t('tech_label')}:</b> ${tech}</div>
+        <p>${es?j.descES:j.descEN}</p>
+        <div class="tech"><b>${t('tech_label')}:</b> ${j.tech}</div>
       </div>`;
   }).join('');
 }
 
 let lang=(()=>{ try{ return localStorage.getItem('lang')||'es'; }catch(e){ return 'es'; } })();
+const vars={ total:yearsSince(CONFIG.careerStart) };
 function updateDOM(){
-  const vars={ total:totalYears, tenure:tenureYears };
   document.querySelectorAll('[data-i18n]').forEach(el=>{ el.innerHTML=i18next.t(el.getAttribute('data-i18n'),vars); });
   renderJobs(lang);
   document.documentElement.lang=lang;
   document.getElementById('langBtn').textContent = lang==='es' ? 'EN' : 'ES';
 }
 function boot(){
-  if(typeof i18next==='undefined'){ renderJobs(lang); return; }
+  if(typeof i18next==='undefined'){
+    // CDN unavailable: fill the summary from the Spanish text so the page is never blank.
+    document.querySelector('.summary').textContent=resources.es.translation.summary.replace('{{total}}',vars.total);
+    renderJobs('es'); return;
+  }
   i18next.init({ lng:lang, fallbackLng:'es', resources, interpolation:{escapeValue:false} }, updateDOM);
   document.getElementById('langBtn').addEventListener('click',()=>{
     lang = lang==='es'?'en':'es';
