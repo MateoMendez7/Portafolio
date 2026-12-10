@@ -132,10 +132,6 @@
   .skill-card:hover .tag{border-color:rgba(56,189,248,.25)}
   .tag.lead{background:rgba(56,189,248,.12);border-color:rgba(56,189,248,.35);color:#bfe7ff;font-weight:500}
 
-  .ai-note{margin-top:26px;display:flex;gap:14px;align-items:flex-start;background:linear-gradient(120deg,rgba(124,92,255,.12),rgba(34,211,238,.06));border:1px solid rgba(124,92,255,.25);border-radius:var(--radius);padding:20px 22px}
-  .ai-note .ic{font-size:1.6rem;line-height:1}
-  .ai-note p{color:var(--muted);font-size:.92rem}
-  .ai-note p b{color:var(--txt)}
 
   /* Timeline */
   .timeline{position:relative;padding-left:34px}
@@ -307,10 +303,9 @@
     <div class="sec-head reveal"><span class="sec-tag" data-i18n="about_tag">// 01 — Sobre mí</span><h2 data-i18n="about_title">Desarrollador full stack orientado a producto</h2></div>
     <div class="about">
       <div class="reveal">
-        <p data-i18n="about_p1">Soy <b>Ingeniero en Sistemas Computacionales</b> con <b>Maestría en Tecnologías de Información especialidad en desarrollo de software</b>, con más de una década construyendo y manteniendo aplicaciones empresariales de extremo a extremo.</p>
+        <p data-i18n="about_p1">Soy <b>Ingeniero en Sistemas Computacionales</b> con <b>Maestría en Tecnologías de Información especialidad en desarrollo de software</b>, con más de una década desarrollando y manteniendo sistemas web para empresas.</p>
         <p data-i18n="about_p2">Inicié mi carrera desarrollando plataformas web con <b>C# .NET</b> y evolucioné hacia el ecosistema <b>full stack moderno</b>: <b>.NET Core, MVC, Web Services y SQL Server</b> en el backend, y <b>Vue.js, Angular y React</b> en el frontend, integrando librerías de componentes como <b>PrimeVue / PrimeNG</b>.</p>
         <p data-i18n="about_p3">Actualmente, en <b>DaCodes</b> asignado a <b>Azzule</b>, desarrollo y doy soporte a una suite de sistemas de <b>certificación de alimentos y auditorías</b> usada internacionalmente, trabajando bajo metodología <b>Scrum</b>.</p>
-        <p data-i18n="about_p4">Aprovecho la <b>Inteligencia Artificial como herramienta para acelerar mi productividad y calidad</b>, manteniendo siempre la capacidad de diseñar, programar y resolver de forma autónoma <b>sin depender de ella</b>.</p>
       </div>
       <div class="panel reveal">
         <h3><span class="ic">🎓</span> <span data-i18n="panel_edu">Formación</span></h3>
@@ -350,7 +345,7 @@
           <span class="tag lead">C# .NET</span><span class="tag lead">.NET Core</span><span class="tag lead">VB.NET</span>
           <span class="tag lead">Java</span><span class="tag lead">Spring Boot</span>
           <span class="tag">ASP.NET MVC</span><span class="tag">Entity Framework</span><span class="tag">LINQ</span>
-          <span class="tag">Web Services</span><span class="tag">API REST</span><span class="tag">Node.js</span><span class="tag">NestJS</span>
+          <span class="tag">Web Services</span><span class="tag">API REST</span><span class="tag">PHP / Laravel</span><span class="tag">Node.js</span><span class="tag">NestJS</span>
         </div>
       </div>
       <div class="skill-card reveal">
@@ -365,7 +360,7 @@
         <div class="head"><span class="ic">🗄️</span><h3 data-i18n="sk_db">Bases de datos</h3></div>
         <div class="tags">
           <span class="tag lead">SQL Server</span><span class="tag" data-i18n="t_sp">Stored Procedures</span><span class="tag">Oracle</span>
-          <span class="tag">MySQL</span><span class="tag">MariaDB</span><span class="tag">TypeORM</span>
+          <span class="tag">MySQL</span><span class="tag">MariaDB</span><span class="tag">PostgreSQL</span><span class="tag">TypeORM</span>
         </div>
       </div>
       <div class="skill-card reveal">
@@ -384,11 +379,10 @@
         </div>
       </div>
       <div class="skill-card reveal">
-        <div class="head"><span class="ic">🤖</span><h3 data-i18n="sk_ai">IA & Aprendizaje</h3></div>
+        <div class="head"><span class="ic">🤖</span><h3 data-i18n="sk_ai">IA y cursos</h3></div>
         <div class="tags">
-          <span class="tag lead" data-i18n="t_ai">IA como apoyo</span><span class="tag">Claude</span>
-          <span class="tag">Codex</span><span class="tag">Cursor</span><span class="tag">Gemini</span><span class="tag">GitHub Copilot</span>
-          <span class="tag" data-i18n="t_course">Curso NestJS — Fernando Herrera</span><span class="tag" data-i18n="t_improve">Mejora continua</span>
+          <span class="tag">GitHub Copilot</span><span class="tag">Claude</span>
+          <span class="tag" data-i18n="t_course">Curso Claude y NestJS, Fernando Herrera</span>
         </div>
       </div>
       <div class="skill-card reveal">
@@ -398,10 +392,6 @@
           <span class="tag" data-i18n="t_ookla">Servidor Ookla Speedtest</span><span class="tag">Linux Server</span>
         </div>
       </div>
-    </div>
-    <div class="ai-note reveal">
-      <span class="ic">🤖</span>
-      <p data-i18n="ai_note"><b>Uso de Inteligencia Artificial:</b> integro herramientas de IA (como Claude) para acelerar mi flujo de trabajo, mejorar la calidad del código y resolver problemas con mayor rapidez. <b>Conservo plena autonomía técnica para desarrollar sin depender de la IA cuando el proyecto así lo requiera.</b> Actualmente me especializo con el curso de <b>Fernando Herrera sobre Claude y NestJS</b>.</p>
     </div>
   </div>
 </section>
@@ -462,7 +452,7 @@
       <div class="proj reveal">
         <div class="proj-head"><div class="pico">🧰</div><span class="prole collab" data-i18n="role_collab">Colaboración</span></div>
         <h3 data-i18n="proj5_t">SIGEFOR — Gestión de Fornituras</h3>
-        <p data-i18n="proj5_p">Sistema de gestión de fornituras (insumos y refacciones) con trazabilidad por <b>código QR</b>, construido con IA usando <b>Claude Code</b> como par de programación.</p>
+        <p data-i18n="proj5_p">Sistema de gestión de fornituras (insumos y refacciones) con trazabilidad por <b>código QR</b>, desarrollado con apoyo de <b>Claude Code</b>.</p>
         <div class="tl-tags"><span class="tag">Angular</span><span class="tag">Ionic</span><span class="tag">.NET</span><span class="tag">SQL Server</span><span class="tag">Claude Code</span><span class="tag" data-i18n="proj5_wip">En progreso</span></div>
         <a href="https://sigefor.numobiz.com/" class="btn btn-ghost" target="_blank" rel="noopener" data-i18n="open_site">Abrir sitio ↗</a>
       </div>
@@ -585,47 +575,46 @@
        · Formato de fecha: 'AAAA-MM-DD'  (año-mes-día)
    ========================================================================= */
 const CONFIG = {
-  // 📅 Fecha de contratación en DaCodes / Azzule (17 de mayo de 2021)
-  //    👉 Ajusta el año aquí cuando lo confirmes:
+  // Hire date at DaCodes / Azzule
   hireDate: '2021-05-17',
 
-  // 📅 Inicio de tu carrera profesional (para "Años de experiencia")
+  // Career start, used for "years of experience"
   careerStart: '2013-01-21',
 
-  // 💼 Empleos (el actual va primero, con current:true)
+  // Jobs: the current one goes first, with current:true
   jobs: [
     {
       current: true,
       since: '2021-05-17',                 // se usa para calcular los años
       roleES: 'Ingeniero de Software',     roleEN: 'Software Engineer',
       companyES: 'DaCodes · Asignado a Azzule', companyEN: 'DaCodes · Assigned to Azzule',
-      descES: 'Desarrollo, configuración y soporte de la suite de sistemas de certificación de alimentos y auditorías: <b>IntegralSystem, IntegralSystem_Utilities, OnlineAuditPortal, AuditClientPortal, WsNotifications</b> y <b>ExcelTool</b>. Diseño e implemento plantillas para la certificación de alimentos y productos, optimizando procesos críticos de negocio.',
-      descEN: 'Development, configuration and support of the food-certification and audit systems suite: <b>IntegralSystem, IntegralSystem_Utilities, OnlineAuditPortal, AuditClientPortal, WsNotifications</b> and <b>ExcelTool</b>. I design and implement templates for food and product certification, optimizing business-critical processes.',
-      tech: ['C# .NET','.NET Core','VB.NET','MVC','SQL Server','Vue.js','JavaScript','Web Services']
+      descES: 'Desarrollo, configuración y soporte de la suite de sistemas de certificación de alimentos y auditorías: <b>IntegralSystem, IntegralSystem_Utilities, OnlineAuditPortal, AuditClientPortal, WsNotifications</b> y <b>ExcelTool</b>. Desarrollo y mejora de las plantillas de certificación de alimentos y productos.',
+      descEN: 'Development, configuration and support of the food-certification and audit systems suite: <b>IntegralSystem, IntegralSystem_Utilities, OnlineAuditPortal, AuditClientPortal, WsNotifications</b> and <b>ExcelTool</b>. Development and improvement of food and product certification templates.',
+      tech: ['C# .NET','.NET Core','VB.NET','ASP.NET MVC','SQL Server','Vue.js','JavaScript','jQuery','Web Services']
     },
     {
       dateES: 'Mar 2020 — Dic 2020', dateEN: 'Mar 2020 — Dec 2020',
-      roleES: 'Full Stack Developer', roleEN: 'Full Stack Developer',
+      roleES: 'Desarrollador Full Stack', roleEN: 'Full Stack Developer',
       companyES: 'Azzait', companyEN: 'Azzait',
-      descES: 'Gestor documental con integración a Google, sistema colaborativo con módulo de administración, y tablero ejecutivo para detección de oportunidades.',
-      descEN: 'Document manager with Google integration, a collaborative system with an admin module, and an executive dashboard for opportunity detection.',
+      descES: 'Gestor de documentos con integración a Google, sistema colaborativo (diseño del módulo de administración) y tablero ejecutivo para detección de oportunidades.',
+      descEN: 'Document manager with Google integration, a collaborative system (I designed the admin module) and an executive dashboard for spotting opportunities.',
       tech: ['Angular','API REST .NET','Python (Dash)']
     },
     {
       dateES: 'Jul 2016 — Mar 2020', dateEN: 'Jul 2016 — Mar 2020',
-      roleES: 'Full Stack Developer', roleEN: 'Full Stack Developer',
+      roleES: 'Desarrollador de Software', roleEN: 'Software Developer',
       companyES: 'Spacyoc · Dycren · Ionobis', companyEN: 'Spacyoc · Dycren · Ionobis',
-      descES: 'Sistema de operaciones financieras (créditos, dispersión, cobranza, inversión y contabilidad), ADDIN administrador de inversiones, y plataformas web de ventas y registro de personal de salud.',
-      descEN: 'Financial operations system (loans, disbursement, collections, investment and accounting), the ADDIN investment manager, and web platforms for sales and healthcare-staff registration.',
-      tech: ['PHP / Laravel','MariaDB','JavaScript','Linux']
+      descES: 'Sistema de operaciones financieras (SOFI) para créditos, dispersión, cobranza, inversión y contabilidad. Sistema ADDIN para administración de inversionistas e inversiones, venta de boletos para agencia de viajes, y sistemas web de venta de créditos y registro de trabajadores de la salud.',
+      descEN: 'Financial operations system (SOFI) for loans, disbursement, collections, investment and accounting. ADDIN system for managing investors and investments, ticket sales for a travel agency, and web systems for credit sales and healthcare-worker registration.',
+      tech: ['PHP / Laravel','MariaDB','JavaScript','jQuery','Linux']
     },
     {
       dateES: '2013 — 2016', dateEN: '2013 — 2016',
       roleES: 'Desarrollador de Software', roleEN: 'Software Developer',
       companyES: 'Integra IT · Secretaría de Salud · ABUCU', companyEN: 'Integra IT · Ministry of Health · ABUCU',
-      descES: 'Aplicaciones para el sector petrolero (PEMEX): cumplimiento regulatorio y plataforma colaborativa. Sistemas de gestión de recursos, verificación y validación, lecciones aprendidas, control de personal y autenticación biométrica.',
-      descEN: 'Applications for the oil & gas sector (PEMEX): regulatory compliance and a collaborative platform. Resource-management, verification & validation, lessons-learned, staff-control and biometric-authentication systems.',
-      tech: ['ASP.NET','Telerik','Entity Framework','Oracle','PHP']
+      descES: 'Aplicaciones ASP.NET para el sector petrolero (PEMEX): cumplimiento regulatorio y plataforma colaborativa. Sistemas de control de personal, metas de programas preventivos, verificación y validación, lecciones aprendidas y autenticación por huella digital.',
+      descEN: 'ASP.NET applications for the oil sector (PEMEX): regulatory compliance and a collaborative platform. Systems for staff control, preventive-program goals, verification and validation, lessons learned, and fingerprint authentication.',
+      tech: ['ASP.NET','Telerik','Entity Framework','Oracle','PHP','Highcharts']
     }
   ]
 };
@@ -642,25 +631,23 @@ const resources = {
     hero_meta_loc:'Nacajuca, Tabasco · México',
     stat_exp:'Años de experiencia', stat_tenure:'Años en DaCodes / Azzule', stat_systems:'Sistemas entregados', stat_certs:'Certificaciones Scrum',
     about_tag:'// 01 — Sobre mí', about_title:'Desarrollador full stack orientado a producto',
-    about_p1:'Soy <b>Ingeniero en Sistemas Computacionales</b> con <b>Maestría en Tecnologías de Información especialidad en desarrollo de software</b>, con más de una década construyendo y manteniendo aplicaciones empresariales de extremo a extremo.',
+    about_p1:'Soy <b>Ingeniero en Sistemas Computacionales</b> con <b>Maestría en Tecnologías de Información especialidad en desarrollo de software</b>, con más de una década desarrollando y manteniendo sistemas web para empresas.',
     about_p2:'Inicié mi carrera desarrollando plataformas web con <b>C# .NET</b> y evolucioné hacia el ecosistema <b>full stack moderno</b>: <b>.NET Core, MVC, Web Services y SQL Server</b> en el backend, y <b>Vue.js, Angular y React</b> en el frontend, integrando librerías de componentes como <b>PrimeVue / PrimeNG</b>.',
     about_p3:'Actualmente, en <b>DaCodes</b> asignado a <b>Azzule</b>, desarrollo y doy soporte a una suite de sistemas de <b>certificación de alimentos y auditorías</b> usada internacionalmente, trabajando bajo metodología <b>Scrum</b>.',
-    about_p4:'Aprovecho la <b>Inteligencia Artificial como herramienta para acelerar mi productividad y calidad</b>, manteniendo siempre la capacidad de diseñar, programar y resolver de forma autónoma <b>sin depender de ella</b>.',
     panel_edu:'Formación', edu_msc_t:'Maestría en Tecnologías de Información', edu_msc_s:'Especialidad en Desarrollo de Software',
     edu_inst:'Instituto Tecnológico de Villahermosa', edu_bsc_t:'Ing. en Sistemas Computacionales',
     panel_certs:'Certificaciones', panel_langs:'Idiomas', lang_es:'Español — Nativo', lang_en:'Inglés — Básico / Técnico',
     skills_tag:'// 02 — Stack tecnológico', skills_title:'Tecnologías que domino', skills_sub:'Herramientas y frameworks con los que diseño, desarrollo y mantengo software en producción.',
-    sk_backend:'Backend', sk_frontend:'Frontend', sk_db:'Bases de datos', sk_tools:'Herramientas & DevOps', sk_method:'Metodologías', sk_ai:'IA & Aprendizaje',
-    t_sp:'Stored Procedures', t_team:'Trabajo en equipo distribuido', t_sdd:'Spec Driven Development (SDD)', t_support:'Soporte y mantenimiento', t_ai:'IA como apoyo', t_course:'Curso NestJS — Fernando Herrera', t_improve:'Mejora continua',
+    sk_backend:'Backend', sk_frontend:'Frontend', sk_db:'Bases de datos', sk_tools:'Herramientas & DevOps', sk_method:'Metodologías', sk_ai:'IA y cursos',
+    t_sp:'Stored Procedures', t_team:'Trabajo en equipo distribuido', t_sdd:'Spec Driven Development (SDD)', t_support:'Soporte y mantenimiento', t_course:'Curso Claude y NestJS, Fernando Herrera',
     sk_net:'Redes & Infraestructura', t_dns:'Servidor DNS (Unbound)', t_ookla:'Servidor Ookla Speedtest',
-    ai_note:'<b>Uso de Inteligencia Artificial:</b> integro herramientas de IA (como Claude) para acelerar mi flujo de trabajo, mejorar la calidad del código y resolver problemas con mayor rapidez. <b>Conservo plena autonomía técnica para desarrollar sin depender de la IA cuando el proyecto así lo requiera.</b> Actualmente me especializo con el curso de <b>Fernando Herrera sobre Claude y NestJS</b>.',
     exp_tag:'// 03 — Trayectoria', exp_title:'Experiencia profesional', present:'Actualidad', year_one:'año', year_other:'años',
     proj_tag:'// 04 — Proyectos destacados', proj_title:'Trabajo seleccionado',
     proj1_t:'Suite de Certificación Azzule', proj1_p:'Plataforma de certificación de alimentos y portales de auditoría usados a nivel internacional. Desarrollo de plantillas, portales de clientes y servicios de notificación.',
     proj2_t:'SOFI — Operaciones Financieras', proj2_p:'Sistema integral para control de créditos, dispersión, cobranza, inversión y contabilidad de una operadora financiera.',
     proj3_t:'Cumplimiento Regulatorio — PEMEX', proj3_p:'Plataforma de cumplimiento regulatorio y sistema colaborativo para el sector petrolero, con reportes y visualizaciones avanzadas.',
     proj4_t:'ADDIN — Administrador de Inversiones', proj4_p:'Control y administración de inversionistas, inversiones, comisiones y pagos de capital para una firma de inversión.',
-    proj5_t:'SIGEFOR — Gestión de Fornituras', proj5_p:'Sistema de gestión de fornituras (insumos y refacciones) con trazabilidad por <b>código QR</b>, construido con IA usando <b>Claude Code</b> como par de programación.', proj5_wip:'En progreso',
+    proj5_t:'SIGEFOR — Gestión de Fornituras', proj5_p:'Sistema de gestión de fornituras (insumos y refacciones) con trazabilidad por <b>código QR</b>, desarrollado con apoyo de <b>Claude Code</b>.', proj5_wip:'En progreso',
     role_creator:'Creador · desarrollado desde cero', role_live:'En producción', role_collab:'Colaboración', role_private:'Demo privada',
     grp_collab:'Colaboraciones', grp_private:'Sistemas propios · demo privada bajo solicitud', grp_work:'Proyectos empresariales',
     ftth_p:'Plataforma SaaS para <b>diseñar redes de fibra óptica FTTH/GPON</b> sobre un mapa y calcular su <b>presupuesto óptico</b> en vivo. En cada tramo el diseñador elige qué splitter colocar —balanceado o desbalanceado— y el motor compara las opciones y recomienda la mejor.',
@@ -693,25 +680,23 @@ const resources = {
     hero_meta_loc:'Nacajuca, Tabasco · Mexico',
     stat_exp:'Years of experience', stat_tenure:'Years at DaCodes / Azzule', stat_systems:'Systems delivered', stat_certs:'Scrum certifications',
     about_tag:'// 01 — About me', about_title:'Product-focused full stack developer',
-    about_p1:'I\'m a <b>Computer Systems Engineer</b> with an <b>MSc in Information Technology, specializing in software development</b>, with over a decade building and maintaining end-to-end enterprise applications.',
+    about_p1:'I\'m a <b>Computer Systems Engineer</b> with an <b>MSc in Information Technology, specializing in software development</b>, with over a decade building and maintaining web systems for businesses.',
     about_p2:'I began my career building web platforms with <b>C# .NET</b> and grew into the <b>modern full stack ecosystem</b>: <b>.NET Core, MVC, Web Services and SQL Server</b> on the backend, and <b>Vue.js, Angular and React</b> on the frontend, integrating component libraries such as <b>PrimeVue / PrimeNG</b>.',
     about_p3:'Currently, at <b>DaCodes</b> assigned to <b>Azzule</b>, I develop and support a suite of <b>food-certification and audit systems</b> used internationally, working under the <b>Scrum</b> methodology.',
-    about_p4:'I leverage <b>Artificial Intelligence as a tool to boost my productivity and quality</b>, while always keeping the ability to design, code and solve problems autonomously <b>without depending on it</b>.',
     panel_edu:'Education', edu_msc_t:'MSc in Information Technology', edu_msc_s:'Software Development specialty',
     edu_inst:'Instituto Tecnológico de Villahermosa', edu_bsc_t:'BSc in Computer Systems Engineering',
     panel_certs:'Certifications', panel_langs:'Languages', lang_es:'Spanish — Native', lang_en:'English — Basic / Technical',
     skills_tag:'// 02 — Tech stack', skills_title:'Technologies I master', skills_sub:'Tools and frameworks I use to design, build and maintain software in production.',
-    sk_backend:'Backend', sk_frontend:'Frontend', sk_db:'Databases', sk_tools:'Tools & DevOps', sk_method:'Methodologies', sk_ai:'AI & Learning',
-    t_sp:'Stored Procedures', t_team:'Distributed teamwork', t_sdd:'Spec Driven Development (SDD)', t_support:'Support & maintenance', t_ai:'AI as support', t_course:'NestJS course — Fernando Herrera', t_improve:'Continuous improvement',
+    sk_backend:'Backend', sk_frontend:'Frontend', sk_db:'Databases', sk_tools:'Tools & DevOps', sk_method:'Methodologies', sk_ai:'AI and courses',
+    t_sp:'Stored Procedures', t_team:'Distributed teamwork', t_sdd:'Spec Driven Development (SDD)', t_support:'Support & maintenance', t_course:'Claude and NestJS course, Fernando Herrera',
     sk_net:'Networks & Infrastructure', t_dns:'DNS server (Unbound)', t_ookla:'Ookla Speedtest server',
-    ai_note:'<b>Use of Artificial Intelligence:</b> I integrate AI tools (such as Claude) to speed up my workflow, improve code quality and solve problems faster. <b>I keep full technical autonomy to build without relying on AI whenever the project requires it.</b> I\'m currently specializing through <b>Fernando Herrera\'s course on Claude and NestJS</b>.',
     exp_tag:'// 03 — Career', exp_title:'Professional experience', present:'Present', year_one:'year', year_other:'years',
     proj_tag:'// 04 — Featured projects', proj_title:'Selected work',
     proj1_t:'Azzule Certification Suite', proj1_p:'Food-certification platform and audit portals used internationally. Development of templates, client portals and notification services.',
-    proj2_t:'SOFI — Financial Operations', proj2_p:'End-to-end system for loans, disbursement, collections, investment and accounting of a financial operator.',
+    proj2_t:'SOFI — Financial Operations', proj2_p:'System for loans, disbursement, collections, investment and accounting of a financial operator.',
     proj3_t:'Regulatory Compliance — PEMEX', proj3_p:'Regulatory-compliance platform and collaborative system for the oil & gas sector, with advanced reports and visualizations.',
     proj4_t:'ADDIN — Investment Manager', proj4_p:'Control and management of investors, investments, commissions and capital payments for an investment firm.',
-    proj5_t:'SIGEFOR — Supplies Management', proj5_p:'A supplies & parts (fornituras) management system with <b>QR-code</b> traceability, built with AI using <b>Claude Code</b> as a pair-programming partner.', proj5_wip:'In progress',
+    proj5_t:'SIGEFOR — Supplies Management', proj5_p:'A supplies & parts (fornituras) management system with <b>QR-code</b> traceability, built with help from <b>Claude Code</b>.', proj5_wip:'In progress',
     role_creator:'Creator · built from scratch', role_live:'Live', role_collab:'Collaboration', role_private:'Private demo',
     grp_collab:'Collaborations', grp_private:'Own systems · private demo on request', grp_work:'Enterprise projects',
     ftth_p:'SaaS platform to <b>design FTTH/GPON fiber networks</b> on a map and compute their <b>optical link budget</b> live. On each span the designer picks which splitter to place — balanced or unbalanced — and the engine compares the options and recommends the best one.',
